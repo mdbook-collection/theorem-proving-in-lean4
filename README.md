@@ -1,6 +1,6 @@
-# Theorem Proving in Lean 4 (Quarto Edition)
+# Theorem Proving in Lean 4 (mdBook Edition)
 
-This repository contains a **Quarto Book** conversion of *Theorem Proving in Lean 4*.
+This repository contains an **mdBook** conversion of *Theorem Proving in Lean 4*.
 
 ## Attribution & Upstream Source
 
@@ -11,12 +11,12 @@ This repository contains a **Quarto Book** conversion of *Theorem Proving in Lea
 
 ## Modifications
 
-This version was automatically converted from the upstream Lean 4 **Verso** sources into standard Quarto Markdown (`.qmd`) and `_quarto.yml` format using [`quarto-books/verso2quarto`](https://github.com/quarto-books/verso2quarto).
+This edition preserves the existing Verso text and examples and adapts navigation, links and compiler output for mdBook. Use `verso2mdbook` to export a new edition from upstream.
 
 ## Rendering Locally
 
 ```bash
-quarto preview
+mdbook serve
 # or
-quarto render
+mdbook build
 ```
