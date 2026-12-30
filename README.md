@@ -16,7 +16,5 @@ This edition preserves the existing Verso text and examples and adapts navigatio
 ## Rendering Locally
 
 ```bash
-mdbook serve
-# or
-mdbook build
+mdbook serve --dest-dir "$(mktemp -d)"
 ```
